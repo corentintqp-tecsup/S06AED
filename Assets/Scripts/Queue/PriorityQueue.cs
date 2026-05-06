@@ -20,6 +20,7 @@ public class PriorityQueue<T>
     public virtual void Enqueue(T value)
     {
         QueueNode<T> newNode = new QueueNode<T>(value);
+        count++;
         if (head == null)
         {
             head = newNode;
@@ -31,6 +32,7 @@ public class PriorityQueue<T>
             {
                 newNode.SetNext(head);
                 head = newNode;
+                return;
             }
             QueueNode<T> evaluator = head;
             while(evaluator.Next != null && !hasHigherPriority(value, evaluator.Next.Value))
@@ -42,7 +44,6 @@ public class PriorityQueue<T>
             // tail.SetNext(newNode);
             // tail = newNode;
         }
-        count++;
     }
 
     public virtual T Dequeue()
