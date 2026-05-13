@@ -15,7 +15,11 @@ MonoBehaviour:
   serializationData:
     SerializedFormat: 2
     SerializedBytes: 
-    ReferencedUnityObjects: []
+    ReferencedUnityObjects:
+    - {fileID: 11400000, guid: af07e3efc7e17524eb3f045078fa6522, type: 2}
+    - {fileID: 11400000, guid: 383230f534b10dd41bb17d511e33fbaf, type: 2}
+    - {fileID: 11400000, guid: 5aac47536cb950642892d3ef69818c4c, type: 2}
+    - {fileID: 11400000, guid: cf5c23c0cfd579643888089d5bdadf42, type: 2}
     SerializedBytesString: 
     Prefab: {fileID: 0}
     PrefabModificationsReferencedUnityObjects: []
@@ -23,11 +27,11 @@ MonoBehaviour:
     SerializationNodes:
     - Name: databaseItems
       Entry: 7
-      Data: 0|System.Collections.Generic.Dictionary`2[[Rarity, Assembly-CSharp],[System.Collections.Generic.List`1[[ItemData,
+      Data: 0|System.Collections.Generic.Dictionary`2[[ItemQuality, Assembly-CSharp],[System.Collections.Generic.List`1[[ItemData,
         Assembly-CSharp]], mscorlib]], mscorlib
     - Name: comparer
       Entry: 7
-      Data: 1|System.Collections.Generic.EnumEqualityComparer`1[[Rarity, Assembly-CSharp]],
+      Data: 1|System.Collections.Generic.EnumEqualityComparer`1[[ItemQuality, Assembly-CSharp]],
         mscorlib
     - Name: 
       Entry: 12
@@ -40,11 +44,64 @@ MonoBehaviour:
       Data: 
     - Name: 
       Entry: 12
+      Data: 2
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
       Data: 0
+    - Name: $v
+      Entry: 7
+      Data: 2|System.Collections.Generic.List`1[[ItemData, Assembly-CSharp]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 2
+    - Name: 
+      Entry: 10
+      Data: 0
+    - Name: 
+      Entry: 10
+      Data: 1
     - Name: 
       Entry: 13
       Data: 
     - Name: 
       Entry: 8
       Data: 
-  entityPrefab: {fileID: 0}
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 1
+    - Name: $v
+      Entry: 7
+      Data: 3|System.Collections.Generic.List`1[[ItemData, Assembly-CSharp]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 2
+    - Name: 
+      Entry: 10
+      Data: 2
+    - Name: 
+      Entry: 10
+      Data: 3
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
